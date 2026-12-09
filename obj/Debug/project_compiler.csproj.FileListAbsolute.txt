@@ -1,0 +1,31 @@
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\bin\Debug\project_compiler.exe.config
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\bin\Debug\project_compiler.exe
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\bin\Debug\project_compiler.pdb
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.AssemblyReference.cache
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.SuggestedBindingRedirects.cache
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.Form1.resources
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.Properties.Resources.resources
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.GenerateResource.cache
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.CoreCompileInputs.cache
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.exe
+C:\Users\abdo1\source\repos\project_compiler\project_compiler\obj\Debug\project_compiler.pdb
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\bin\Debug\project_compiler.exe.config
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\bin\Debug\project_compiler.exe
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\bin\Debug\project_compiler.pdb
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.AssemblyReference.cache
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.Form1.resources
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.Properties.Resources.resources
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.GenerateResource.cache
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.CoreCompileInputs.cache
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.exe
+C:\Users\huawei\Downloads\project_compiler\project_compiler\project_compiler\obj\Debug\project_compiler.pdb
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\bin\Debug\project_compiler.exe.config
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\bin\Debug\project_compiler.exe
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\bin\Debug\project_compiler.pdb
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.AssemblyReference.cache
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.Form1.resources
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.Properties.Resources.resources
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.GenerateResource.cache
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.csproj.CoreCompileInputs.cache
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.exe
+C:\Users\huawei\Downloads\final project compiler\project_compiler\project_compiler\obj\Debug\project_compiler.pdb
